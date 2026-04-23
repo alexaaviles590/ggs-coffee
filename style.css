@@ -1,0 +1,93 @@
+/* RESET */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+/* BODY */
+body {
+    font-family: 'Segoe UI', sans-serif;
+    background: linear-gradient(to bottom, #f5f1eb, #e6d3b3);
+    color: #4b2e2e;
+}
+
+/* HEADER */
+header {
+    background-color: #6f4e37;
+    color: white;
+    text-align: center;
+    padding: 30px;
+}
+
+/* NAV */
+nav {
+    background-color: #d2b48c;
+    display: flex;
+    justify-content: center;
+}
+
+nav a {
+    padding: 15px;
+    text-decoration: none;
+    color: #4b2e2e;
+    font-weight: bold;
+}
+
+nav a:hover {
+    background-color: #6f4e37;
+    color: white;
+}
+
+/* SECTIONS */
+section {
+    padding: 40px;
+    text-align: center;
+}
+
+/* CARDS */
+.container {
+    display: flex;
+    justify-content: center;
+}
+
+
+/* BOTÓN */
+button {
+    padding: 10px 20px;
+    background-color: #6f4e37;
+    color: white;
+    border: none;
+    cursor: pointer;
+}
+
+/* FOOTER */
+footer {
+    background-color: #6f4e37;
+    color: white;
+    padding: 10px;
+}
+
+.container {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+}
+
+/* CARD */
+.card {
+    background: white;
+    width: 250px;
+    margin: 15px;
+    border-radius: 10px;
+    overflow: hidden; /* IMPORTANTE */
+    box-shadow: 0 5px 15px rgba(0,0,0,0.1);
+}
+
+/* IMÁGENES CONTROLADAS */
+.card img {
+    width: 100%;
+    height: 180px;        /* tamaño fijo */
+    object-fit: cover;    /* recorta sin deformar */
+}
+

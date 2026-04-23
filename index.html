@@ -1,0 +1,145 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>GG's Coffee</title>
+
+<style>
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    background-color: #f5f1eb;
+    color: #4b2e2e;
+}
+
+header {
+    background-color: #6f4e37;
+    color: white;
+    padding: 20px;
+    text-align: center;
+}
+
+nav {
+    background-color: #d2b48c;
+    padding: 10px;
+    text-align: center;
+}
+
+nav a {
+    margin: 10px;
+    text-decoration: none;
+    color: #4b2e2e;
+    font-weight: bold;
+}
+
+section {
+    padding: 20px;
+}
+
+.card {
+    background: white;
+    padding: 15px;
+    margin: 10px;
+    border-radius: 10px;
+    box-shadow: 0 0 10px rgba(0,0,0,0.1);
+}
+
+.container {
+    display: flex;
+    flex-wrap: wrap;
+}
+
+img {
+    width: 100%;
+    border-radius: 10px;
+}
+
+footer {
+    background-color: #6f4e37;
+    color: white;
+    text-align: center;
+    padding: 10px;
+}
+</style>
+</head>
+
+<body>
+
+<header>
+    <h1>☕ GG's Coffee</h1>
+    <p>Tu espacio ideal para café y productividad</p>
+</header>
+
+<nav>
+    <a href="#home">Inicio</a>
+    <a href="#menu">Menú</a>
+    <a href="#promo">Promociones</a>
+    <a href="#pedidos">Pedidos</a>
+    <a href="#fidelidad">Fidelización</a>
+    <a href="#contacto">Contacto</a>
+</nav>
+
+<section id="home">
+    <h2>Bienvenido</h2>
+    <p>Disfruta del mejor café en un ambiente cómodo y moderno.</p>
+</section>
+
+<section id="menu">
+    <h2>Menú</h2>
+    <div class="container">
+        <div class="card">
+            <img src="https://i.pinimg.com/736x/24/78/39/247839acf2f8d4476aa0cbe739d25737.jpg">
+            <h3>Latte</h3>
+            <p>$50 MXN</p>
+            <button onclick="agregarAlCarrito('Latte', 50)">Agregar</button>
+        </div>
+        <div class="card">
+            <img src="https://i.pinimg.com/736x/2a/44/cc/2a44cc65979518b6dea88f71a689c168.jpg">
+            <h3>Cappuccino</h3>
+            <p>$45 MXN</p>
+            <button onclick="agregarAlCarrito('Cappuccino', 45)">Agregar</button>
+        </div>
+        <div class="card">
+            <img src="https://i.pinimg.com/1200x/76/e8/9c/76e89c8ce460d786027d244e0b35aa44.jpg">
+            <h3>Pan dulce</h3>
+            <p>$30 MXN</p>
+        </div>
+    </div>
+</section>
+
+<section id="carrito">
+    <h2>Carrito</h2>
+    <ul id="lista-carrito"></ul>
+    <p>Total: $<span id="total">0</span> MXN</p>
+    <button onclick="comprar()">Comprar</button>
+</section>
+
+
+<section id="promo">
+    <h2>Promociones</h2>
+    <p>2x1 en cafés todos los viernes ☕</p>
+</section>
+
+<section id="pedidos">
+    <h2>Pedidos en línea</h2>
+    <button onclick="alert('Pedido realizado')">Ordenar ahora</button>
+</section>
+
+<section id="fidelidad">
+    <h2>Programa de fidelización</h2>
+    <p>Acumula puntos y obtén bebidas gratis.</p>
+</section>
+
+<section id="contacto">
+    <h2>Contacto</h2>
+    <p>Email: gigiaviles590@ggcoffee.com</p>
+</section>
+
+<footer>
+    <p>© 2026 GG's Coffee</p>
+</footer>
+
+<script src="js/script.js"></script>
+</body>
+</html>
